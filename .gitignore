@@ -1,0 +1,16 @@
+# 허용 목록 방식: 기본은 전부 제외하고 소스·문서·번역(원문 없는 것)만 올린다(ROM·빌드 결과물·원문 대사 금지)
+*
+!.gitignore
+!README.md
+!tools/
+!tools/*.py
+!tools/*.ps1
+!docs/
+!docs/*.md
+!data/
+!data/ko.tsv
+!data/terms.tsv
+!data/ko_fix.tsv
+!data/tr_mine/
+!data/tr_mine/*.tsv
+__pycache__/
