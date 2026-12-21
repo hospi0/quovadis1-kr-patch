@@ -13,7 +13,7 @@ import disc, sprt
 G = 'C:/claude/utils/font/Galmuri-v2.40.3/'
 F14 = ImageFont.truetype(G + 'Galmuri14.ttf', 15); F11C = ImageFont.truetype(G + 'Galmuri11-Condensed.ttf', 12); F11 = ImageFont.truetype(G + 'Galmuri11.ttf', 12)
 MJ = 'C:/claude/utils/font/nanum-myeongjo/'
-BASE = {7: ('B01.CHR', 0x10140), 6: ('B01.CHR', 0x56C0), 0x407: ('E01.CHR', 0x7640), 0x20D: ('E01.CHR', 0x29C00), 0x409: ('E01.CHR', 0x5D640), 0x406: ('E01.CHR', 0x5ABC0), 0x20A: ('E01.CHR', 0x21DC0),
+BASE = {7: ('B01.CHR', 0x10140), 6: ('B01.CHR', 0x56C0), 0x407: ('E01.CHR', 0x7640), 0x20D: ('E01.CHR', 0x29C00), 0x409: ('E01.CHR', 0x5D640), 0x406: ('E01.CHR', 0x5ABC0), 0x20A: ('E01.CHR', 0x21DC0), 0x20E: ('E01.CHR', 0x2E800),
         0x486: ('E02.CHR', 0), 0x40C: ('E05.CHR', 0), 0x40A: ('E06.CHR', 0), 0x300: ('E07.CHR', 0x900), 0x310: ('E07.CHR', 0x2880), 0x320: ('E07.CHR', 0x16880), 0x330: ('E07.CHR', 0x19080), 0x3D0: ('E07.CHR', 0x1B600)}
 FONT = {}                                                             # 전부 갈무리11 — 원본 글자 세로 14(테두리 포함)를 넘지 않게(하스피 «원본보다 크지 않아?»)
 PLATE = {6: ({1, 29, 106, 255}, 193, 106, 1), 0x40A: ({170, 246}, 244, 246, 170)}   # 글자 값들, 판 값, 몸통, 테두리
@@ -177,7 +177,7 @@ def build(log=print):
 
 
 def preview(new):
-    C = json.load(open('work/cram.json')); PAL = {'7': ('scene', 7), '6': ('tag', 3), '407': ('e01b', 7), '20D': ('e01', 7), '409': ('ship', 7), '406': ('ship', 6), '20A': ('e01', 7), '486': ('e02', 6), '40C': ('e05', 6), '300': ('e07', 4), '310': ('e07', 4), '320': ('e07', 4), '330': ('e07', 4), '3D0': ('e07', 4)}
+    C = json.load(open('work/cram.json')); PAL = {'7': ('scene', 7), '6': ('tag', 3), '407': ('e01b', 7), '20D': ('e01', 7), '409': ('ship', 7), '406': ('ship', 6), '20A': ('e01', 7), '20E': ('e01', 7), '486': ('e02', 6), '40C': ('e05', 6), '300': ('e07', 4), '310': ('e07', 4), '320': ('e07', 4), '330': ('e07', 4), '3D0': ('e07', 4)}
     os.makedirs('work/gfx', exist_ok=True); lf = ImageFont.truetype('C:/Windows/Fonts/malgun.ttf', 13); GR = collections.OrderedDict()
     for i, v in new.items(): GR.setdefault(i.split(':')[0], []).append((i, v))
     for g, L in GR.items():
